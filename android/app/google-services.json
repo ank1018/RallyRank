@@ -1,0 +1,47 @@
+{
+    "project_info": {
+        "project_number": "225688373780",
+        "project_id": "rallyrank-b2339",
+        "storage_bucket": "rallyrank-b2339.firebasestorage.app"
+    },
+    "client": [
+        {
+            "client_info": {
+                "mobilesdk_app_id": "1:225688373780:android:726740bc9a8fcfc02f3501",
+                "android_client_info": {
+                    "package_name": "com.rallyrank"
+                }
+            },
+            "oauth_client": [
+                {
+                    "client_id": "225688373780-6mnmhi258kpgq3rna6o051ubmj2qpasv.apps.googleusercontent.com",
+                    "client_type": 1,
+                    "android_info": {
+                        "package_name": "com.rallyrank",
+                        "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+                    }
+                },
+                {
+                    "client_id": "225688373780-rvgdiqrr3pm711m0m9savm7ujo4pep87.apps.googleusercontent.com",
+                    "client_type": 3
+                }
+            ],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyAlRUnOS0d_iu8OCvzLj9nBwKgFr7FuDg4"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": [
+                        {
+                            "client_id": "225688373780-rvgdiqrr3pm711m0m9savm7ujo4pep87.apps.googleusercontent.com",
+                            "client_type": 3
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "configuration_version": "1"
+}

@@ -1,4 +1,21 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# RallyRank
+
+Badminton scoring and stats app – React Native version (replicates the Android app). Built with React Navigation (bottom tabs: Play, Matches, Analysis, Profile), Firebase Auth (phone OTP) and Firestore.
+
+## Firebase setup
+
+1. Create or use an existing Firebase project and enable **Phone** sign-in.
+2. **Android**: Add `google-services.json` to `android/app/`.
+3. **iOS**: Add `GoogleService-Info.plist` to the Xcode project (e.g. `ios/RallyRank/`).
+4. Deploy Firestore rules and indexes from this folder:
+   - Rules: `firestore.rules`
+   - Indexes: `firestore.indexes.json` (e.g. `firebase deploy --only firestore`).
+
+Then run the app; login uses phone number + OTP.
+
+---
+
+This is a [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
 # Getting Started
 
